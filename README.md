@@ -14,7 +14,7 @@ Live speech-to-text and translation for conferences: streaming sentence segmenta
 Live captions are only useful if the transcription is accurate in noisy rooms and sentences are cut at the right place, in real time.
 
 ### Architecture
-![architecture](docs/architecture.svg)
+![architecture](docs/architecture.svg?v=06801c7d)
 
 `Microphone` → `Denoising (spectral gating / Demucs / DeepFilterNet, RMS, VAD)` → `ASR: fine-tuned Whisper` → `SaT streaming segmentation` → `Machine translation` → `Live captions`
 
@@ -46,7 +46,7 @@ Transcription et traduction en direct de conférences : segmentation des phrases
 Des sous-titres en direct ne sont utiles que si la transcription reste juste dans une salle bruyante et si les phrases sont coupées au bon endroit, en temps réel.
 
 ### Architecture
-![architecture](docs/architecture.svg)
+![architecture](docs/architecture.svg?v=06801c7d)
 
 `Microphone` → `Denoising (spectral gating / Demucs / DeepFilterNet, RMS, VAD)` → `ASR: fine-tuned Whisper` → `SaT streaming segmentation` → `Machine translation` → `Live captions`
 
