@@ -4,7 +4,7 @@
 
 🇬🇧 English · [🇫🇷 Version française](#-version-française)
 
-**Context** — Chamk Consulting, 2026
+**Context** — Company project, 2026
 
 Live speech-to-text and translation for conferences: streaming sentence segmentation, Whisper and audio denoising.
 
@@ -36,7 +36,7 @@ Live captions are only useful if the transcription is accurate in noisy rooms an
 
 ### AI Translation — traduction de conférences en temps réel
 
-**Contexte** — Chamk Consulting, 2026
+**Contexte** — Projet d'entreprise, 2026
 
 Transcription et traduction en direct de conférences : segmentation des phrases en streaming, Whisper et débruitage audio.
 
